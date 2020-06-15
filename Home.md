@@ -1,6 +1,6 @@
-Witajcie na gicie naszego studenckiego projektu Inglisz Quiz!
+Witajcie na githubie naszego studenckiego projektu Inglisz Quiz!
 
-Naszym zadaniem jest stworzenie aplikacji, która pomoże najmłodszym okiełznać trudy nauki nowego języka. Wszyscy dobrze wiemy, że dzieci najlepiej i najefektywniej uczą się poprzez zabawę, postanowiliśmy stworzyć quiz, który będzie pomagał im szybko zapamiętywać słówka z innego języka, nawet te najtrudniejsze!
+Naszym zadaniem jest stworzenie aplikacji, która pomoże użytkownikom okiełznać trudy nauki nowego języka. Wszyscy dobrze wiemy, że najlepiej przyswajamy wiedzę poprzez gry umysłowe, postanowiliśmy stworzyć quiz, który będzie pomagał szybko zapamiętywać słówka z innego języka, nawet te najtrudniejsze!
 
 
-Aplikacja jest przeznaczona dla użytkowników w przedziale wiekowym 7-10 lat.
+Aplikacja jest przeznaczona dla użytkowników od ok 10 roku życia.
